@@ -3,7 +3,10 @@
 [![CC BY 4.0][cc-by-shield]][cc-by]
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4734289.svg)](https://doi.org/10.5281/zenodo.4734289)
 
+![High and low 10 MHz ordinary ray paths over the plasma frequency of a Chapman layer](ordinary-rays.png)
 
+The two paths connect the same points, 10 degrees of latitude apart. In the
+[default example](main.py), the high ray reaches 343 km and the low ray reaches 281 km.
 
 ## Introduction
 
